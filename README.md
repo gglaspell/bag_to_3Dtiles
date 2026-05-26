@@ -1,3 +1,6 @@
+# 🔥 Update
+To reduce the number of managed repos, I have integrated this code into a new repo called [bellhop](https://github.com/gglaspell/bellhop).
+
 # ROS 2 Bag to 3D Tileset Converter
 
 Convert ROS 2 bag files containing LiDAR point clouds and GPS data into georeferenced **3D Tiles** (PNTS format) ready for streaming in CesiumJS or any 3D Tiles-compatible viewer.
